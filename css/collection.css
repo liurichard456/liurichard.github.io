@@ -1,0 +1,327 @@
+/* ============ 文集 · 古风样式 ============ */
+/* 配色：宣纸底 + 墨色字 + 朱砂点缀 */
+
+body.gufeng {
+  background: #f7f3ea;
+  color: #3b342a;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
+}
+
+/* 导航与页脚适配 */
+body.gufeng .navbar {
+  background: rgba(247, 243, 234, 0.92);
+  border-bottom-color: #e5ddcc;
+}
+
+body.gufeng .logo span {
+  color: #a63f3a;
+}
+
+body.gufeng .nav-links a:hover,
+body.gufeng .nav-links a.active {
+  color: #a63f3a;
+  border-bottom-color: #a63f3a;
+}
+
+body.gufeng .footer {
+  background: transparent;
+  border-top-color: #e5ddcc;
+}
+
+body.gufeng .footer a:hover {
+  color: #a63f3a;
+}
+
+body.gufeng a {
+  color: #a63f3a;
+}
+
+body.gufeng a:hover {
+  color: #7e2f2b;
+}
+
+/* ============ 文集头部 ============ */
+.collection-header {
+  text-align: center;
+  padding: 44px 20px 32px;
+}
+
+.collection-header .seal {
+  display: inline-block;
+  width: 46px;
+  height: 46px;
+  line-height: 46px;
+  background: #a63f3a;
+  color: #f7f3ea;
+  font-size: 24px;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  font-family: "STKaiti", "KaiTi", serif;
+}
+
+.collection-header h1 {
+  font-size: 32px;
+  letter-spacing: 14px;
+  text-indent: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.collection-header .intro {
+  color: #8a8172;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.gu-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #c9bda2;
+  margin: 8px auto 36px;
+  max-width: 420px;
+}
+
+.gu-divider::before,
+.gu-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ddd3bd;
+}
+
+/* ============ 文集列表卡片 ============ */
+.scroll-list {
+  display: grid;
+  gap: 22px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.scroll-card {
+  background: #fffdf8;
+  border: 1px solid #e5ddcc;
+  border-radius: 4px;
+  padding: 30px 36px;
+  transition: transform 0.25s, box-shadow 0.25s;
+  position: relative;
+}
+
+.scroll-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  bottom: 12px;
+  width: 3px;
+  background: #a63f3a;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.scroll-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(59, 52, 42, 0.08);
+}
+
+.scroll-card:hover::before {
+  opacity: 1;
+}
+
+.scroll-card h3 {
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.scroll-card h3 a {
+  color: #3b342a;
+}
+
+.scroll-card h3 a:hover {
+  color: #a63f3a;
+}
+
+.scroll-meta {
+  color: #8a8172;
+  font-size: 13px;
+  display: flex;
+  gap: 18px;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.scroll-excerpt {
+  color: #5c5546;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 14px;
+}
+
+.scroll-more {
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+/* ============ 文集文章页 ============ */
+.gu-article {
+  background: #fffdf8;
+  border: 1px solid #e5ddcc;
+  border-radius: 4px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 56px 52px;
+}
+
+.gu-article > header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.gu-article h1 {
+  font-size: 28px;
+  letter-spacing: 6px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.gu-meta {
+  color: #8a8172;
+  font-size: 14px;
+  letter-spacing: 2px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gu-preface {
+  text-align: center;
+  color: #5c5546;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin: 26px auto 0;
+  max-width: 560px;
+  line-height: 2;
+}
+
+/* 诗词条目 */
+.poem-block {
+  padding: 40px 8px 36px;
+  border-bottom: 1px dashed #ddd3bd;
+}
+
+.poem-block:last-of-type {
+  border-bottom: none;
+}
+
+.poem-title {
+  text-align: center;
+  font-size: 22px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.poem-year {
+  text-align: center;
+  color: #8a8172;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+}
+
+.poem-lines {
+  text-align: center;
+  font-size: 19px;
+  line-height: 2.4;
+  letter-spacing: 3px;
+  color: #3b342a;
+}
+
+.poem-note {
+  margin-top: 24px;
+  background: #f5f0e3;
+  border-left: 3px solid #a63f3a;
+  padding: 16px 22px;
+  color: #5c5546;
+  font-size: 15px;
+  line-height: 2;
+  text-align: justify;
+}
+
+.poem-note strong {
+  color: #a63f3a;
+}
+
+/* 整体特点 */
+.gu-summary {
+  margin-top: 44px;
+}
+
+.gu-summary h2 {
+  text-align: center;
+  font-size: 22px;
+  letter-spacing: 6px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.gu-summary dl {
+  display: grid;
+  gap: 14px;
+}
+
+.gu-summary .item {
+  background: #f5f0e3;
+  border-radius: 4px;
+  padding: 16px 22px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #5c5546;
+}
+
+.gu-summary .item b {
+  color: #a63f3a;
+  margin-right: 10px;
+  letter-spacing: 2px;
+}
+
+.gu-footnote {
+  margin-top: 32px;
+  color: #8a8172;
+  font-size: 13px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.gu-back {
+  display: block;
+  text-align: center;
+  margin-top: 40px;
+  letter-spacing: 3px;
+  font-size: 15px;
+}
+
+/* ============ 响应式 ============ */
+@media (max-width: 640px) {
+  .collection-header h1 {
+    font-size: 26px;
+    letter-spacing: 8px;
+    text-indent: 8px;
+  }
+
+  .gu-article {
+    padding: 36px 22px;
+  }
+
+  .scroll-card {
+    padding: 24px 22px;
+  }
+
+  .poem-lines {
+    font-size: 17px;
+    letter-spacing: 2px;
+  }
+}
