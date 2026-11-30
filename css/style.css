@@ -69,15 +69,6 @@ img {
   font-size: 20px;
   font-weight: 700;
   color: var(--text);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.logo-img {
-  height: 44px;
-  width: auto;
-  border-radius: 6px;
 }
 
 .logo span {
