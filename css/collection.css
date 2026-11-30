@@ -240,6 +240,10 @@ body.gufeng a:hover {
   color: #3b342a;
 }
 
+.poem-lines .famous {
+  color: #a63f3a;
+}
+
 .poem-note {
   margin-top: 24px;
   background: #f5f0e3;
